@@ -115,6 +115,8 @@ Frontend Setup
 - npm install
 - npm run dev
 
+![Uploading image.png…]()
+
 
 🖥️ Features
 
@@ -127,5 +129,6 @@ Frontend Setup
 - Stores chat history in MongoDB
 
 - Easy to extend with new keywords and responses
+
 
 
